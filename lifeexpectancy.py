@@ -1,5 +1,5 @@
 import pandas as pd 
-mport numpy as np 
+import numpy as np 
 import matplotlib.pyplot as plt 
 import seaborn as sns 
 
@@ -10,8 +10,8 @@ data.isnull().any()
 
 labels =['population','life_exp', 'gdp_cap']
 
-for 1 in labels:
-    sns.boxplot(y=data[1], palette='winter')
+for i in labels:
+    sns.boxplot(y=data[i], palette='winter')
     plt.show()
 
 sns.boxplot(y='gdp_cap', x='continent', data=data, palette='virdis')
@@ -20,16 +20,16 @@ sns.boxplot(y='life_exp', x='continent', data=data, palette='virdis')
 sns.violinplot(y='gdp_cap', x='continent', data=data, palette='bright')
 sns.violinplot(y='life_exp', x='continent', data=data, palette='bright')
 
-for 1 in labels:
-    sns.kdeplot(data[1])
+for i in labels:
+    sns.kdeplot(data[i])
     plt.show()
 
-for 1 in labels:
-    plt.hist(data[1])
-    plt.xlabel(1)
+for i in labels:
+    plt.hist(data[i])
+    plt.xlabel(i)
     plt.show()
 
-for 1 in labels:
-    sns.distplot(data[1])
+for i in labels:
+    sns.distplot(data[i])
     plt.show()
-    print("Skewness is :", data[1].skew())
+    print("Skewness is :", data[i].skew())
